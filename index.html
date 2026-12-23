@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vedant Sundar</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://vedantsundar.me/">
+<script>
+(function () {
+  var site = "https://vedantsundar.me";
+  // old address (first part of the path) -> page on the new site
+  var pages = {
+    research: "/research.html",
+    projects: "/projects.html",
+    outreach: "/outreach.html",
+    hobbies: "/hobbies.html",
+    about: "/about.html",
+    bio: "/about.html",
+    authors: "/about.html"
+  };
+  var first = location.pathname.toLowerCase().split("/").filter(Boolean)[0] || "";
+  first = first.replace(/\.html?$/, "");
+  var target = Object.prototype.hasOwnProperty.call(pages, first) ? pages[first] : "/";
+  location.replace(site + target);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://vedantsundar.me/"></noscript>
+</head>
+<body>
+<p>This site has moved to <a href="https://vedantsundar.me/">vedantsundar.me</a>.</p>
+</body>
+</html>
